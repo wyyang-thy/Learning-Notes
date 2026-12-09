@@ -168,7 +168,7 @@ PY
 ../env/bin/python -u 02_run_samap.py
 ```
 
-##### 5、画图
+##### 5、画图，但最终没按这个来
 ```
 cat > 03_plot_joint_umap.py <<'PY'
 import anndata as ad
